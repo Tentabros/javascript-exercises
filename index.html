@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Activity 5</title>
+</head>
+<body>
+    <div class="lab-act-1">
+            <label for="arrayInput">Enter 6 numbers (comma separated):</label><br>
+            <input type="text" id="arrayInput" name="arrayInput"><br><br>
+            <input type="button" value="Calculate Sum" onclick="sumOfArray()">
+            <p id="resultText">Sum is: </p>
+    </div>
+
+    <p>==============================</p>
+
+    <div class="lab-act-2">
+        <label for="yearInput">Enter a year:</label><br>
+        <input type = "text" id = "yearInput"><br><br>
+        <input type="button" value="check if leap year" onclick="leapYear(yearInput.value)">
+        <p id="resultYear">Is this year a leap year?</p>
+    </div>
+
+    <p>==============================</p>
+
+    <div class="lab-act-3">
+        <label>Checking if each number (0-16) is even or odd:</label><br><br>
+        <input type = "button" value = "Check Numbers" onclick="isEven()">
+        <p id="resultEvenOdd"></p>
+    </div>
+
+    <p>==============================</p>
+
+    <div class="lab-act-4">
+        <label>Multiplication and Division of 2 numbers:</label><br>
+        <input type ="text" id="num1" placeholder="Enter first number"><br><br>
+        <input type ="text" id="num2" placeholder="Enter second number"><br><br>
+        <input type="button" value="Multiply numbers" onclick="multiplyBy(num1.value,num2.value)">
+        <input type = "button" value="divide numbers" onclick = "divideBy(num1.value,num2.value)">
+        <p id="resultMultiply">Multiplication Result: </p>
+        <p id="resultDivide">Division Result: </p>
+    </div>
+
+    <p>==============================</p>
+
+    <div class="lab-act-5">
+        <label>Convert Temperature values to and from Calsius and Farenheit: </label><br>
+        <input type="text" id="temperature" placeholder="Enter Celsius/Farenheit"><br><br>
+        <input type ="button" value="Convert TO FARENHEIT" onclick="CenToFar(temperature.value)">
+        <input type="button" value="Convert TO CELSIUS" onclick="FarToCen(temperature.value)">
+        <p id="resultTemp">Temperature Result: </p>
+    </div>
+
+    <p>==============================</p>
+    <div class="lab-act-6">
+        <label>Reverse the Number</label><br>
+        <input type="text" id="numberToReverse" placeholder="Enter a number"><br><br>
+        <input type="button" value="Reverse the Number" onclick="rev_num(numberToReverse.value)">
+        <p id="resultReverse">Reversed Number: </p>
+    </div>
+
+    <p>==============================</p>
+    <div class="lab-act-7">
+        <label>Check If Palindrome</label><br>
+        <input type="text" id="palindromeCheck" placeholder="Input a word"><br><br>
+        <input type="button" value="Check If Palindrome" onclick="checkPalindrome(palindromeCheck.value)">
+        <p id="palindromeResult">Word is: </p>
+    </div>
+
+    <p>==============================</p>
+    <div class="lab-act-8">
+        <label>Check if first char is uppercase: </label><br>
+        <input type="text" id="firstCharCheck" placeholder="Enter word/sentence"><br><br>
+        <input type ="button" value="Check First Char" onclick="upper_case(firstCharCheck.value)">
+        <p id="FirstCharCheckResult">Is first Chat Uppercase: </p>
+    </div>
+
+    <p>==============================</p>
+    <div class="lab-act-9">
+        <label>change bg color of the paragraph below: </label>
+        <p id="changeBgColorP">lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+        <input type="button" value="Change bg color randomly" onclick="set_background()">
+    </div>
+
+    <p>==============================</p>
+    <div class="lab-act-10">
+        <label>Check mobile number validity</label>
+        <input type="text" id="mobileNoCheck" placeholder="Input a Mobile Number"><br><br>
+        <input type="button" value = "Check mobile number" onclick="MobileNoValidation(mobileNoCheck.value)">
+        <p id="checkMobileNo">Mobile Number is: </p>    
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="Lab_activity_5.js"></script>
+    
+</body>
+</html>
